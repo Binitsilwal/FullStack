@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Course 1: HTML Basics</title>
+	<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+	<header class="navbar">
+		<div class="logo">Hamro Online School</div>
+		<nav>
+			<a href="index.html">Home</a>
+			<a href="index.html#courses">Courses</a>
+			<a href="index.html#about">About Us</a>
+		</nav>
+	</header>
+
+	<main>
+
+		<!-- INTRO -->
+		<section class="c1-intro">
+			<div class="c1-text">
+				<a href="index.html#courses" class="c1-back">&larr; Back to courses</a>
+				<h1>Course 1: HTML Basics</h1>
+				<p>Learn how to build web pages from scratch. No experience needed.</p>
+			</div>
+			
+			<img src="image/course1.jpg.png" alt="Student learning HTML">
+		
+		</section>
+
+		<!-- VIDEO AND AUDIO -->
+		<section class="c1-media">
+			<h2>Watch and Listen</h2>
+			<div class="c1-media-box">
+				<figure>
+					<video controls>
+						<source src="media/lesson.mp4" type="video/mp4">
+					</video>
+					<figcaption>Video: Intro to HTML</figcaption>
+				</figure>
+				<figure>
+					<audio controls>
+						<source src="media/lesson.mp3" type="audio/mpeg">
+					</audio>
+					<figcaption>Audio: Lesson 1 summary</figcaption>
+				</figure>
+			</div>
+		</section>
+
+		<!-- SHORT EXPLANATION -->
+		<section class="c1-explain">
+			<h2>What is HTML?</h2>
+			<p>HTML stands for <strong>HyperText Markup Language</strong>. It builds the structure of every web page.</p>
+
+			<h3>Basic structure</h3>
+<pre><code>&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+			<h3>Common tags</h3>
+			<ul>
+				<li><code>&lt;h1&gt;</code> is a heading</li>
+				<li><code>&lt;p&gt;</code> is a paragraph</li>
+				<li><code>&lt;a&gt;</code> is a link</li>
+				<li><code>&lt;img&gt;</code> is an image</li>
+				<li><code>&lt;ul&gt;</code> is a list</li>
+			</ul>
+		</section>
+
+	</main>
+
+	<footer>
+		<p>&copy; 2026 Hamro Online School Nepal</p>
+	</footer>
+
+</body>
+</html>
