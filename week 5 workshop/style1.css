@@ -1,0 +1,123 @@
+/* ===== COURSE 1 PAGE ===== */
+
+/* Intro (Flexbox) */
+.c1-intro {
+	display: flex;
+	align-items: center;
+	gap: 30px;
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 30px 20px;
+}
+
+
+.c1-text {
+	flex: 1;
+}
+
+.c1-text h1 {
+	color: #2c3e50;
+	margin: 10px 0;
+}
+
+.c1-back {
+	color: #2980b9;
+	text-decoration: none;
+	font-size: 14px;
+}
+
+.c1-intro img {
+	width: 250px;          /* small photo */
+	height: 170px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+
+/* Video and audio (Grid) */
+.c1-media,
+.c1-explain {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 10px 20px 25px;
+}
+
+.c1-media h2,
+.c1-explain h2 {
+	color: #2c3e50;
+	border-bottom: 3px solid #e67e22;
+	padding-bottom: 5px;
+	margin-bottom: 15px;
+}
+
+.c1-media-box {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
+	align-items: start;
+}
+
+.c1-media figure {
+	background: white;
+	border: 1px solid #ddd;
+	border-radius: 10px;
+	padding: 10px;
+}
+
+.c1-media video {
+	width: 100%;
+	max-height: 200px;     /* small video */
+	background: #000;
+	border-radius: 6px;
+}
+
+.c1-media audio {
+	width: 100%;
+}
+
+.c1-media figcaption {
+	margin-top: 8px;
+	font-size: 13px;
+	font-style: italic;
+	color: #666;
+	text-align: center;
+}
+
+/* Explanation */
+.c1-explain h3 {
+	margin: 15px 0 8px;
+}
+
+.c1-explain ul {
+	padding-left: 22px;
+}
+
+.c1-explain code {
+	background: #eef1f5;
+	color: #c0392b;
+	padding: 2px 5px;
+	border-radius: 4px;
+}
+
+.c1-explain pre {
+	background: #2c3e50;
+	color: white;
+	padding: 12px;
+	border-radius: 8px;
+	overflow-x: auto;
+}
+
+.c1-explain pre code {
+	background: none;
+	color: inherit;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+	.c1-intro {
+		flex-direction: column;
+	}
+
+	.c1-media-box {
+		grid-template-columns: 1fr;
+	}
+}
